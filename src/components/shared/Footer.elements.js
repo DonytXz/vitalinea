@@ -61,7 +61,7 @@ export const LinkA = styled.div`
   }
 `;
 
-export const AchorsContainer = styled.a`
+export const AchorsContainer = styled.div`
   display: flex;
   flex-direction: row;
 `;

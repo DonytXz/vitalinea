@@ -63,11 +63,9 @@ export const TasteTitle = styled.p`
   color: #000;
 `;
 
-export const Taste = styled.p.attrs((props) => ({
-  background: props.back || "transparent",
-}))`
+export const Taste = styled.p`
   color: #000;
-  background: ${(props) => props.background};
+  background: ${(props) => props.$background || "transparent"};
   min-width: 50px;
   height: 15px;
   padding: 8px;

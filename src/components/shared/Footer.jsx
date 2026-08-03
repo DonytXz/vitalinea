@@ -1,4 +1,3 @@
-import React from "react";
 import {
   AchorsContainer,
   Content,
@@ -17,10 +16,10 @@ const Footer = () => {
     <>
       <FooterContainer>
         <ImgContainer>
-          <img src={Brand2} />
-          <img src={Brand1} />
+          <img src={Brand2} alt="Danone" />
+          <img src={Brand1} alt="Vitalínea" />
         </ImgContainer>
-        <ImageL src={Brand1} />
+        <ImageL src={Brand1} alt="Vitalínea" />
         <Content>
           <AchorsContainer>
             <LinkA>Términos y condiciones </LinkA>
@@ -31,7 +30,7 @@ const Footer = () => {
             Danone de México 2017 ©. Todos los derechos reservados 2017
           </ParaGraph>
         </Content>
-        <ImageR src={Brand2} />
+        <ImageR src={Brand2} alt="Danone" />
       </FooterContainer>
     </>
   );

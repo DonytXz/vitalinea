@@ -1,4 +1,3 @@
-import React from "react";
 import {
   DropDownContainer,
   ListItem,
@@ -20,8 +19,8 @@ const DropDown = () => {
     <>
       <DropDownContainer>
         <UnorderList>
-          {menu.map((item, index) => {
-            return <DropDownItem key={index} item={item} />;
+          {menu.map((item) => {
+            return <DropDownItem key={item.name} item={item} />;
           })}
         </UnorderList>
       </DropDownContainer>

@@ -1,4 +1,3 @@
-import React from "react";
 import {
   Product,
   ProductContsatiner,
@@ -15,10 +14,10 @@ const Products = () => {
       <ProductsContainer>
         <ProductsTitle>LA FAMILIA VITALÍNEA</ProductsTitle>
         <ProductsContent>
-          {products.map((product, index) => {
+          {products.map((product) => {
             return (
-              <ProductContsatiner key={index}>
-                <Product src={product.img} />
+              <ProductContsatiner key={product.name}>
+                <Product src={product.img} alt={product.name} />
                 <ProductName>{product.name}</ProductName>
               </ProductContsatiner>
             );
