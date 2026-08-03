@@ -1,4 +1,3 @@
-import React from "react";
 import {
   HeroContainer,
   ImgProductHero,
@@ -24,11 +23,11 @@ const Hero = () => {
     <>
       <HeroContainer>
         <HeroContent>
-          <ImgProductHero src={ProductImg} />
+          <ImgProductHero src={ProductImg} alt="Vitalínea Bebible Fresa" />
           <InfoContainer>
             <TasteContainer>
               <TasteTitle>Sabor:</TasteTitle>
-              <Taste back={"#dc9c9c"}>Fresa</Taste>
+              <Taste $background="#dc9c9c">Fresa</Taste>
               <Taste>Guayaba</Taste>
               <Taste>Toronja</Taste>
             </TasteContainer>
@@ -40,13 +39,13 @@ const Hero = () => {
             </Paragraph>
             <Action>Comprar en Walmart</Action>
             <IconContainer>
-              <Icon src={Avalada} />
-              <Icon src={Less100k} />
+              <Icon src={Avalada} alt="Producto avalado" />
+              <Icon src={Less100k} alt="Menos de 100 kilocalorías" />
             </IconContainer>
       
           </InfoContainer>
         </HeroContent>
-      <ArrowDown src={ArrowDownImg} />
+      <ArrowDown src={ArrowDownImg} alt="Ver información nutrimental" />
       </HeroContainer>
     </>
   );

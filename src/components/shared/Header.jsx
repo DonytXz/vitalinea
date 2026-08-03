@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Logo, HeaderContainer,   SocialIconsContend, } from "./Header.elements";
 import { Menu, MobileMenu, DropDown } from "./header/";
 import imgLogo from "assets/img/logo.jpg";
@@ -6,24 +6,24 @@ import {
   SocialIconsContainer,
   SocialIcon,
 } from "./header/Menu.components";
-import { socialIcons } from "data/sicialIcons";
+import { socialIcons } from "data/socialIcons";
 
 const Header = () => {
-  const [openMoible, setOpenMobile] = useState(false);
+  const [openMobile, setOpenMobile] = useState(false);
   return (
     <>
       <HeaderContainer>
-        <Logo src={imgLogo} />
+        <Logo src={imgLogo} alt="Vitalínea" />
         <Menu />
-        <MobileMenu openMoible={openMoible} setOpenMobile={setOpenMobile} />
+        <MobileMenu openMobile={openMobile} setOpenMobile={setOpenMobile} />
       </HeaderContainer>
-      {openMoible && (
+      {openMobile && (
         <>
           <DropDown />
           <SocialIconsContainer>
             <SocialIconsContend>
-              {socialIcons.map((item, index) => {
-                return <SocialIcon key={index} src={item.url} />;
+              {socialIcons.map((item) => {
+                return <SocialIcon key={item.name} src={item.url} alt={item.name} />;
               })}
             </SocialIconsContend>
           </SocialIconsContainer>

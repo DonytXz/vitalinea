@@ -49,8 +49,6 @@ export const NutrimentalTable = styled.div`
   padding: 20px;
 `;
 
-export const Paragraph = styled.p.attrs((props) => ({
-  fontWeight: props.fontW || "normal",
-}))`
-  font-weight: ${(props) => props.fontWeight};
+export const Paragraph = styled.p`
+  font-weight: ${(props) => props.$fontWeight || "normal"};
 `;

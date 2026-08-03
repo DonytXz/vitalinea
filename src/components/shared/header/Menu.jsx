@@ -1,5 +1,4 @@
-import React from "react";
-import { socialIcons } from "data/sicialIcons";
+import { socialIcons } from "data/socialIcons";
 import { menu } from "data/menu";
 import {
   MenuContainer,
@@ -23,13 +22,13 @@ const Menu = () => {
     <>
       <MenuContainer>
         <UnorderList>
-          {menu.map((item, index) => {
-            return <MenuItem key={index} item={item} />;
+          {menu.map((item) => {
+            return <MenuItem key={item.name} item={item} />;
           })}
         </UnorderList>
         <SocialIconsContainer>
-          {socialIcons.map((item, index) => {
-            return <SocialIcon key={index} src={item.url} />;
+          {socialIcons.map((item) => {
+            return <SocialIcon key={item.name} src={item.url} alt={item.name} />;
           })}
         </SocialIconsContainer>
       </MenuContainer>

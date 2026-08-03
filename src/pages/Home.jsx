@@ -1,4 +1,3 @@
-import React from "react";
 import { Header, Footer } from "../components/shared";
 import { Hero, Nutrimental, Products } from "../components/Home";
 

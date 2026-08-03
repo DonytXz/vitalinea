@@ -4,15 +4,15 @@ import youtube from "assets/img/icons/youtube.svg";
 
 export const socialIcons = [
   {
-    name: "facebook",
+    name: "Facebook",
     url: facebook,
   },
   {
-    name: "facebook",
+    name: "Instagram",
     url: instagram,
   },
   {
-    name: "facebook",
+    name: "YouTube",
     url: youtube,
   },
 ];

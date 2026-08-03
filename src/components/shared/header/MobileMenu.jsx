@@ -1,16 +1,19 @@
-import React from "react";
 import { MobileMenuContainer } from "./MobileMenu.components";
 
 const MobileMenu = (props) => {
-  const { openMoible, setOpenMobile } = props;
+  const { openMobile, setOpenMobile } = props;
 
   const handleOpen = () => {
-    setOpenMobile(!openMoible);
+    setOpenMobile(!openMobile);
   };
 
   return (
     <>
-      <MobileMenuContainer onClick={handleOpen}>
+      <MobileMenuContainer
+        aria-label="Abrir menú"
+        onClick={handleOpen}
+        type="button"
+      >
         <svg
           xmlns="http://www.w3.org/2000/svg"
           className="icon icon-tabler icon-tabler-menu-2"
